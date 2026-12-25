@@ -1,5 +1,8 @@
 # Go Tailor (গো টেইলার — লামিয়া টেইলার্স)
 
+> ### [Download Go Tailor APK (Direct Download)](https://github.com/ajoy0999i-stack/go-tailor-app/raw/main/releases/app-release.apk)
+> Android Release APK (`v1.0.0` • ~51.1 MB • `releases/app-release.apk`)
+
 Ultra-lightweight, 100% offline-first Bangla Android app built with Flutter (Material 3) and bundled `Noto Sans Bengali` typography.
 
 ## Features
@@ -20,7 +23,7 @@ Ultra-lightweight, 100% offline-first Bangla Android app built with Flutter (Mat
   - Full Settings screen: Shop & Memo editor, Master Rate List manager (edit/add/reset defaults), one-tap JSON backup export/import (file, copy, paste), font size toggle, and Bangla voice test.
 
 ## APK Download
-- Prebuilt release APK: `releases/app-release.apk` (also attached under GitHub Releases).
+- [Download Go Tailor APK (Direct Download)](https://github.com/ajoy0999i-stack/go-tailor-app/raw/main/releases/app-release.apk) — `releases/app-release.apk` (SHA-1 in `releases/app-release.apk.sha1`).
 
 ## Build from Source
 ```bash
